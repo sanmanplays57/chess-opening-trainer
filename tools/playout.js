@@ -1,0 +1,143 @@
+/* Plays every book line on to checkmate: White uses the computer's best move, Black plays like a
+   typical club opponent (obvious moves: captures, checks, attacks on pieces, development, with a
+   fixed random seed so every game is reproducible). Only games that end in a real checkmate for
+   White are kept.
+   Usage: node tools/playout.js <rep> <from> <to> <outfile>
+          node tools/playout.js merge   (combines tools/playout-*.json into js/playouts.js) */
+'use strict';
+const path = require('path');
+const fs = require('fs');
+const C = require(path.join(__dirname, '..', 'js', 'engine.js'));
+const H = require(path.join(__dirname, '..', 'js', 'search.js'));
+const ALL = require(path.join(__dirname, '..', 'js', 'repertoire.js'));
+const Book = require(path.join(__dirname, '..', 'js', 'book.js'));
+
+const MAX_PLIES = 160;
+
+function rng(seed) {
+  let s = seed >>> 0;
+  return () => { s = (Math.imul(s, 1664525) + 1013904223) >>> 0; return s / 4294967296; };
+}
+function hashStr(t) { let h = 2166136261; for (const ch of t) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+const same = (a, b) => a.from === b.from && a.to === b.to && (a.promo || '') === (b.promo || '');
+const isMate = (s) => C.inCheck(s) && C.legalMoves(s).length === 0;
+
+/* Black: a sub-1000 opponent, sampled from the same model the page uses (H.opponentModel).
+   It always takes a mate in one; otherwise it picks by the model's probabilities. */
+function blackMove(st, rand) {
+  const legal = C.legalMoves(st);
+  for (const m of legal) if (isMate(C.makeMove(st, m))) return m;
+  const model = H.opponentModel(st);
+  let r = rand();
+  for (const x of model) { r -= x.p; if (r <= 0) return x.move; }
+  return model[model.length - 1].move;
+}
+
+/* (previous hand-rolled version, kept for reference) */
+function blackMoveOld(st, rand, ply) {
+  const legal = C.legalMoves(st);
+  for (const m of legal) if (isMate(C.makeMove(st, m))) return m;
+  if (rand() < 0.35) {
+    const best = H.suggest(st, { depth: 2, top: 1, timeMs: 400 })[0];
+    if (best) { const m = legal.find((x) => same(x, best.move)); if (m) return m; }
+  }
+  const weights = legal.map((m) => {
+    const after = C.makeMove(st, m);
+    let w = 1;
+    if (C.inCheck(after)) w = 3;
+    if (m.captured) {
+      const defended = H.attackersOf(after.board, m.to, 'w').length > 0;
+      w = Math.max(w, H.VAL[m.captured] >= H.VAL[m.piece] || !defended ? 5 : 2.5);
+    }
+    for (let i = 0; i < 64; i++) {
+      const p = after.board[i];
+      if (!p || C.colorOf(p) !== 'w' || p === 'K') continue;
+      if (H.attackersOf(after.board, i, 'b').indexOf(m.to) < 0) continue;
+      if (H.VAL[p] > H.VAL[m.piece] || !H.attackersOf(after.board, i, 'w').length) w = Math.max(w, 3);
+    }
+    if ((m.piece === 'N' || m.piece === 'B') && (m.from >> 3) === 7) w = Math.max(w, 2);
+    if (m.castle) w = Math.max(w, 2.5);
+    if (m.piece === 'K' && !m.castle) w = Math.min(w, 0.3);
+    return w;
+  });
+  let r = rand() * weights.reduce((a, b) => a + b, 0);
+  for (let k = 0; k < legal.length; k++) { r -= weights[k]; if (r <= 0) return legal[k]; }
+  return legal[legal.length - 1];
+}
+
+/* White: the practical choice against a sub-1000 opponent (traps preferred, but only moves that
+   stay safe against the best defense), avoiding repetitions. */
+function whiteMove(st, seen) {
+  const r = H.practical(st, { timeMs: 3500 });
+  const list = r.practical.length ? r.practical : r.safe;
+  if (!list.length) return null;
+  for (const c of list) {
+    if (c.mateIn) return c.move;
+    const k = C.positionKey(C.makeMove(st, c.move));
+    if (!seen.has(k)) return c.move;
+  }
+  return list[0].move;
+}
+
+function playOut(line, seedText, side) {
+  let s = C.parseFEN(C.START);
+  for (const san of line.sans) s = C.makeMove(s, C.moveFromSan(s, san));
+  if (!C.legalMoves(s).length) return null;
+  const rand = rng(hashStr(seedText));
+  const seen = new Map();
+  const out = [];
+  for (let ply = 0; ply < MAX_PLIES; ply++) {
+    const legal = C.legalMoves(s);
+    if (!legal.length) break;
+    const k = C.positionKey(s);
+    seen.set(k, (seen.get(k) || 0) + 1);
+    if (seen.get(k) >= 3 || s.half >= 100) return { result: 'draw', moves: out };
+    const m = s.turn === side ? whiteMove(s, seen) : blackMove(s, rand);
+    out.push(C.san(s, m, legal));
+    s = C.makeMove(s, m);
+  }
+  if (isMate(s) && s.turn !== side) return { result: 'mate', moves: out };
+  return { result: isMate(s) ? 'lost' : 'unfinished', moves: out };
+}
+
+if (process.argv[2] === 'merge') {
+  const merged = {};
+  for (const f of fs.readdirSync(__dirname).filter((x) => /^playout-.*\.json$/.test(x))) {
+    const data = JSON.parse(fs.readFileSync(path.join(__dirname, f), 'utf8'));
+    for (const [rep, games] of Object.entries(data)) Object.assign(merged[rep] = merged[rep] || {}, games);
+  }
+  let n = 0;
+  for (const rep of Object.values(merged)) n += Object.keys(rep).length;
+  const js = '/* Generated by tools/playout.js: each book line played on to checkmate (White: practical computer choice, Black: sub-1000 opponent model). */\n' +
+    '(function (root) {\n  var api = ' + JSON.stringify(merged, null, 1) + ';\n  root.PLAYOUTS = api;\n' +
+    '  if (typeof module !== \'undefined\' && module.exports) module.exports = api;\n})(typeof self !== \'undefined\' ? self : this);\n';
+  fs.writeFileSync(path.join(__dirname, '..', 'js', 'playouts.js'), js);
+  console.log(`merged ${n} games into js/playouts.js`);
+  process.exit(0);
+}
+
+const [repId, from, to, outFile] = process.argv.slice(2);
+const rep = ALL.repertoires.find((r) => r.id === repId);
+const side = rep.side || 'w';
+const book = Book.buildBook(C, rep.lines, side);
+const result = {};
+const lo = +from, hi = Math.min(+to, rep.lines.length);
+for (let i = lo; i < hi; i++) {
+  const line = rep.lines[i];
+  /* only where the book actually ends: a line that runs into another line needs no game of its own */
+  const endNode = book.nodes.get(line.keys[line.keys.length - 1]);
+  if (endNode.edges.length) { console.log(`${rep.id} #${i} ${line.title}: book continues, skipped`); continue; }
+  const t0 = Date.now();
+  let res = null;
+  /* a few seeds, in case a game ends in a draw; keep the first that ends in mate */
+  for (let attempt = 0; attempt < 3 && !(res && res.result === 'mate'); attempt++) {
+    const r = playOut(line, `${rep.id}|${line.title}|${attempt}`, side);
+    if (r === null) { res = null; break; }
+    res = r;
+  }
+  const secs = ((Date.now() - t0) / 1000).toFixed(0);
+  if (res && res.result === 'mate') result[line.title] = res.moves.join(' ');
+  console.log(`${rep.id} #${i} ${line.title}: ${res ? res.result + ' in ' + Math.ceil(res.moves.length / 2) + ' more moves' : 'already over'} (${secs}s)`);
+}
+fs.writeFileSync(outFile, JSON.stringify({ [rep.id]: result }));
+console.log('STATUS: OK');

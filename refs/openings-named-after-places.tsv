@@ -1,0 +1,266 @@
+# SOURCE: https://en.wikipedia.org/wiki/List_of_chess_openings_named_after_places (read 2026-11-26; page edited 30 Oct 2026)
+# Copied row for row (261 rows, the page's alphabetical order). Moves are AS WRITTEN on the page, typos included:
+# check every line with the engine before using it (rows 21, 62, 104 are known to be garbled on the page).
+# Used for the "Named after places" column on the Openings page (js/places.js), added in batches, most famous first.
+# Columns: n<TAB>name<TAB>moves
+1	Aachen Gambit (Nimzowitsch Defense)	1.e4 Nc6 2.d4 d5 3.exd5 Nb4
+2	Aasum Gambit (Dunst Opening)	1.Nc3 d5 2.e4 dxe4 3.Bc4
+3	Abbazia Defense (King's Gambit)	1.e4 e5 2.f4 exf4 3.Nf3 d5
+4	Adelaide Countergambit (King's Gambit)	1.e4 e5 2.f4 Nc6 3.Nf3 f5
+5	Agincourt Defense (English Opening)	1.c4 e6
+6	Aleppo Gambit (= Queen's Gambit)	1.d4 d5 2.c4
+7	Amazon Attack (Queen's Pawn Opening)	1.d4 d5 2.Qd3
+8	American Attack (Dutch, Staunton Gambit)	1.d4 f5 2.e4 fxe4 3.Nd2
+9	American Attack (Sicilian, Taimanov)	1.e4 c5 2.Nf3 e6 3.d4 cxd4 4.Nxd4 Nc6 5.Nc3 Nf6 6.Ndb5 Bb4 7.Nd6+
+10	Amsterdam Variation (Sicilian, Najdorf)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6.f4
+11	Amsterdam Variation (Sicilian, Dragon)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 6.Be3 Bg7 7.Be2 Nc6 8.Qd2
+12	Arctic Defense (Zukertort Opening)	1.Nf3 f6
+13	Argentine Gambit (Baltic Defense)	1.d4 d5 2.c4 Bf5 3.cxd5 Bxb1 4.Qa4+ c6 5.dxc6 Nxc6
+14	Argentine Variation (Cambridge Springs)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.e3 c6 6.Nf3 Qa5 7.Nd2 Bb4 8.Qc2 0-0 9.Bh4
+15	Arkhangelsk (Archangel) Defense (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 b5 6.Bb3 Bb7
+16	Armenian Variation (French Defense)	1.e4 e6 2.d4 d5 3.Nc3 Bb4 4.e5 c5 5.a3 Ba5 6.b4 cxd4
+17	Australian Defense	1.d4 Na6
+18	Australian Gambit (King's Gambit)	1.e4 e5 2.f4 exf4 3.Nf3 g5 4.Bc4 g4 5.h4
+19	Austrian Attack (Pirc Defense)	1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.f4
+20	Austrian Defense (QGD)	1.d4 d5 2.c4 c5
+21	Baguio Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 Nxe4 6.d4 b5 7.Bb3 d5 8.dxe5 Be6 9.c3 Bc5 10.Nbd2 0-0 11.Bc2 Bf5
+22	Balkan Gambit	1.e4 e6 2.Nf3 d5 3.d3 dxe4 4.Ng5
+23	Baltic Defense (QGD)	1.d4 d5 2.c4 Bf5
+24	Baltic Defense (Polish Opening)	1.b4 d5 2.Bb2 Bf5
+25	Baltic Opening (= Dunst Opening)	1.Nc3
+26	Basque Gambit (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 Be7 6.d4 exd4 7.e5 Ne4 8.c3
+27	Basque Opening	1.d4 Nf6 2.b3
+28	Batavo Gambit (Bird's Opening)	1.f4 d5 2.Nf3 c5 3.e4 dxe4
+29	Battambang Opening	1.Nc3 e5 2.a3
+30	Bavarian Gambit	1.e4 e5 2.c4 d5
+31	Bayreuth Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.Bxc6
+32	Belgrade Gambit (Four Knights)	1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.d4 exd4 5.Nd5
+33	Benelux Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 Bc5 4.c3 Nf6 5.0-0 0-0 6.d4 Bb6
+34	Berlin Defense (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6
+35	Beverwijk Variation (Ruy Lopez, Berlin)	1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.0-0 Bc5
+36	Birmingham Defense (= St. George Defense)	1.e4 a6
+37	Birmingham Gambit (Polish Opening)	1.b4 c5
+38	Bled Variation (English Opening)	1.c4 c6 2.Nf3 d5 3.b3 Nf6 4.Bb2 g6
+39	Bohemian Attack (Caro-Kann)	1.e4 c6 2.Ne2
+40	Brazilian Defense	1.e4 e5 2.Nf3 Qe7
+41	Bremen Variation (English Opening)	1.c4 e5 2.Nc3 Nf6 3.g3
+42	Breslau Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 Nxe4 6.d4 b5 7.Bb3 d5 8.dxe5 Be6 9.c3 Be7 10.Re1 0-0 11.Nd4 Nxe5
+43	Brooklyn Defense (Alekhine's Defense)	1.e4 Nf6 2.e5 Ng8
+44	Brussels Gambit (Sicilian)	1.e4 c5 2.Nf3 f5
+45	Budapest Gambit	1.d4 Nf6 2.c4 e5
+46	Bulgarian Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a5
+47	Calabrese Countergambit (Bishop's Opening)	1.e4 e5 2.Bc4 f5
+48	Cambridge Gambit (Alekhine's Defense)	1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.c4 Nb6 5.f4 g5
+49	Cambridge Springs Variation (QGD)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.Nf3 c6 6.e3 Qa5
+50	Canadian Gambit (Indian Game)	1.d4 Nf6 2.Nd2 c5 3.e4
+51	Canadian Opening (Indian Game)	1.d4 Nf6 2.Nd2
+52	Carlsbad Variation (Slav)	1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5 6.Ne5 Nbd7 7.Nxc4 Qc7 8.g3 e5
+53	Carlsbad Variation (Sicilian, Wing Gambit)	1.e4 c5 2.b4 cxb4 3.a3 bxa3
+54	Catalan Opening	1.d4 Nf6 2.c4 e6 3.g3 d5 4.Bg2
+55	Chelyabinsk Variation (Sicilian)	1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5 6.Ndb5 d6 7.Bg5 a6 8.Na3 b5
+56	Chicago Defense (Sicilian, Smith-Morra)	1.e4 c5 2.d4 cxd4 3.c3 dxc3 4.Nxc3 d6 5.Bc4 e6 6.Nf3 Nf6 7.0-0 a6
+57	Chicago Gambit (Irish Gambit)	1.e4 e5 2.Nf3 Nc6 3.Nxe5? Nxe5 4.d4
+58	Chinese Variation (Pirc Defense)	1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Be2 Bg7 5.g4!?
+59	Chinese Variation (Sicilian, Dragon)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 6.Be3 Bg7 7.f3 0-0 8.Qd2 Nc6 9.Bc4 Bd7 10.0-0-0 Rb8
+60	Clarendon Court Variation (Benoni)	1.d4 c5 2.d5 f5
+61	Cocquio Countergambit (QGD)	1.d4 d5 2.c4 Nf6 3.cxd5 c6
+62	Cologne Gambit (Ware Opening)	1.a4 b6 2.d4 d5 2.Nc3 Nd7 (garbled on the page)
+63	Colorado Gambit (Nimzowitsch Defense)	1.e4 Nc6 2.Nf3 f5
+64	Copenhagen Defense (Danish Gambit)	1.e4 e5 2.d4 exd4 3.c3 dxc3 4.Bc4 cxb2 5.Bxb2 Bb4+
+65	Cracow Variation (Italian Game)	1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Kf1?!
+66	Czech Defense (Tarrasch's name for the Slav)	1.d4 d5 2.c4 c6
+67	Czech Defense (Pribyl System, Pirc)	1.e4 d6 2.d4 Nf6 3.Nc3 c6
+68	Czech Defense (Polish Opening)	1.b4 e5 2.Bb2 d6
+69	Czech-Indian Variation (Indian Game)	1.d4 Nf6 2.Nf3 c6
+70	Czech Variation (Benoni)	1.d4 Nf6 2.c4 c5 3.d5 e5
+71	Czech Variation (Old Indian)	1.d4 Nf6 2.c4 d6 3.Nc3 c6
+72	Czech Variation (Slav)	1.d4 d5 2.c4 c6 3.Nc3 Nf6 4.Nf3 dxc4 5.a4 Bf5
+73	Danish Gambit	1.e4 e5 2.d4 exd4 3.c3
+74	Danube Gambit	1.d4 Nf6 2.c4 g6 3.d5 b5 4.cxb5 a6 5.bxa6 c6
+75	Dresden Opening	1.e4 e5 2.Nf3 Nc6 3.c4
+76	Duisburg Gambit (QGD)	1.d4 d5 2.c4 e6 3.Nc3 c5 4.cxd5 cxd4
+77	Düsseldorf Gambit (Van Geet Opening)	1.Nc3 c5 2.b4
+78	Dutch Defense	1.d4 f5
+79	Dutch Variation (Slav)	1.d4 d5 2.c4 c6 3.Nc3 Nf6 4.Nf3 dxc4 5.a4 Bf5 6.e3
+80	Dutch Variation (Réti Opening)	1.Nf3 f5
+81	Dutch Variation (Nimzowitsch-Larsen)	1.b3 f5
+82	East Indian Defense	1.d4 Nf6 2.Nf3 g6
+83	Edinburgh Variation (Caro-Kann)	1.e4 c6 2.d4 d5 3.Nd2 Qb6
+84	English Attack (Sicilian, Najdorf)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6.Be3 and 7.f3
+85	English Defense	1.d4 e6 2.c4 b6
+86	English Opening	1.c4
+87	Finnish Variation (Caro-Kann)	1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 h6
+88	Florentine Gambit (King's Indian)	1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.f4 0-0 6.Be2 c5 7.d5 e6 8.Nf3 exd5 9.e5
+89	Folkestone (Swedish) Variation (QGD)	1.d4 d5 2.c4 e6 3.Nc3 c5 4.cxd5 exd5 5.Nf3 Nc6 6.g3 c4
+90	Fort Knox Variation (French Defense)	1.e4 e6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bd7 5.Nf3 Bc6
+91	Frankfurt Variation (French Defense)	1.e4 e6 2.d4 d5 3.Nc3 Nf6 4.Bg5 Be7 5.e5 Ng8 6.Be3 b6
+92	French Defense	1.e4 e6
+93	Genoa Opening (= Grob Attack)	1.g4
+94	Gent Gambit (Amar Opening)	1.Nh3 d5 2.g3 e5 3.f4 Bxh3 4.Bxh3 exf4 5.0-0 fxg3 6.hxg3
+95	German Defense (Polish Opening)	1.b4 d5 2.Bb2 Qd6
+96	Glasgow Kiss Variation (Slav)	1.d4 d5 2.c4 c6 3.Nc3 Nf6 4.e3 Bf5 5.cxd5 cxd5 6.Qb3 Nc6
+97	Gothenburg System (Scandinavian)	1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5 4.d4 e5 5.Nf3
+98	Gothenburg Variation (Sicilian, Najdorf)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6.Bg5 e6 7.f4 Be7 8.Qf3 h6 9.Bh4 g5
+99	Granada Gambit (Two Knights, Blackburne)	1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6 bxc6 8.Qf3 cxb5 9.Qxa8
+100	Graz Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 b5 5.Bb3 Bc5
+101	Graz Attack (Nimzowitsch-Larsen)	1.b3 d5 2.Ba3
+102	Greek Defense (= Owen's Defense)	1.e4 b6
+103	Guatemalan Defense (Owen's Defense)	1.e4 b6 2.d4 Ba6
+104	Hastings Variation (QGD)	1.d4 d5 2.c4 e6 3.Nf3 Nf6 4.Bg5 h6 5.Bxf6 Qxf6 8.Nc3 c6 7.Qb3 (garbled on the page)
+105	Hollywood Variation (King's Indian)	1.d4 Nf6 2.Nf3 g6 3.c4 Bg7 4.Nc3 0-0 5.e3 d6 6.Be2 Nc6
+106	Hungarian Attack (English Opening)	1.c4 e5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.Rb1
+107	Hungarian Defense	1.e4 e5 2.Nf3 Nc6 3.Bc4 Be7
+108	Hungarian (Breyer) Gambit (King's Gambit)	1.e4 e5 2.f4 exf4 3.Qf3
+109	Hungarian Gambit (Catalan)	1.d4 Nf6 2.c4 e6 3.g3 e5
+110	Hungarian Opening (Benko's Opening)	1.g3
+111	Hungarian Variation (Sicilian)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Qxd4
+112	Icelandic Gambit (Scandinavian)	1.e4 d5 2.exd5 Nf6 3.c4 e6
+113	Indian Defenses (group)	1.d4 Nf6
+114	Inverted Hungarian Opening	1.e4 e5 2.Nf3 Nc6 3.Be2
+115	Irish Gambit	1.e4 e5 2.Nf3 Nc6 3.Nxe5
+116	Israeli (Halasz) Gambit	1.e4 e5 2.d4 exd4 3.f4
+117	Italian Gambit	1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4
+118	Italian Game	1.e4 e5 2.Nf3 Nc6 3.Bc4 (Bc5)
+119	Jalalabad Defense	1.e4 e5 2.Nf3 c5 or 1.e4 c5 2.Nf3 e5
+120	Kahiko-Hula Gambit (English Opening)	1.c4 e5 2.e3 Nf6 3.f4 exf4 4.Nf3
+121	Karlsruhe Variation (Blackmar-Diemer)	1.d4 d5 2.e4 dxe4 3.f3 g6
+122	Kazakh Variation (King's Indian)	1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 0-0 6.Be2 Na6
+123	Kecskemet Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 Be7 6.Re1 d6 7.c3 0-0 8.d4 Bd7 9.Nbd2 Be8
+124	Kemeri Variation (King's Indian)	1.d4 Nf6 2.c4 g6 3.g3 d5
+125	Kentucky Opening (Jerome Gambit)	1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.Bxf7+? Kxf7 5.Nxe5+ Nxe5
+126	Keoni-Hiva Gambit (Van't Kruijs)	1.e3 e5 2.Nc3 Nf6 3.f4 exf4 4.Nf3 (also with 2...Nc6 or 2...d5)
+127	Kiel Variation (Scandinavian)	1.e4 d5 2.exd5 Nf6 3.d4 Nxd5 4.c4 Nb4
+128	Latvian Gambit	1.e4 e5 2.Nf3 f5
+129	Leipzig (Müller-Schulze) Gambit	1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Nxe5?!
+130	Lemberg (Lviv) Gambit	1.Nf3 Nf6 2.e4 or 1.Nf3 d5 2.e4
+131	Lemberg Countergambit	1.d4 d5 2.e4 dxe4 3.Nc3 e5
+132	Leningrad Variation (Dutch)	1.d4 f5 2.g3 g6
+133	Lisbon Gambit (Dutch)	1.d4 f5 2.g4 fxg4 3.h3
+134	Lisbon Gambit (English Rat)	1.d4 d6 2.c4 e5 3.dxe5 Nc6
+135	Lithuanian Variation (Mikenas Defense)	1.d4 Nc6 2.c4 e5 3.d5 Nce7
+136	Lodz Variation (Tarrasch Defense)	1.d4 d5 2.c4 e6 3.Nc3 c5 4.cxd5 exd5 5.Nf3 Nc6 6.g3
+137	London System	1.d4 d5 2.Nf3 Nf6 3.Bf4 (also 1.d4 Nf6 2.Nf3 e6 3.Bf4; 1.d4 Nf6 2.Nf3 g6 3.Bf4)
+138	Macedonian Variation (English Opening)	1.c4 e5 2.Nc3 Nf6 3.f4
+139	Maltese Falcon Attack	1.d4 Nf6 2.g4 Nxg4 3.f3 Nf6 4.e4
+140	Manhattan Gambit (Dutch)	1.d4 f5 2.Qd3 Nf6 3.g4
+141	Manhattan (Westphalia) Variation (QGD)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.Nf3 Bb4 (or 5.e3 Bb4)
+142	Mannheim Variation (QGA)	1.d4 d5 2.c4 dxc4 3.Nf3 Nf6 4.Qa4+
+143	Mar del Plata Variation (King's Indian)	1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 0-0 6.Be2 e5 7.0-0 Nc6 8.d5 Ne7
+144	Margate Variation (Sicilian)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 Nc6 6.Bg5 e6 7.Bb5
+145	Marienbad Variation (Sicilian, Wing Gambit)	1.e4 c5 2.b4 cxb4 3.a3 d5 4.exd5 Qxd5 5.Bb2
+146	Massachusetts Defense (Caro-Kann)	1.e4 c6 2.d4 f5
+147	Mediterranean Defense (French)	1.e4 e6 2.d4 Nf6
+148	Meran Variation (Semi-Slav)	1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 e6 5.e3 Nbd7 6.Bd3 dxc4 7.Bxc4
+149	Mexican Defense (Black Knights' Tango)	1.d4 Nf6 2.c4 Nc6
+150	Miami Variation (Italian Gambit)	1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Bxd4 5.Nxd4 Nxd4 6.Be3
+151	Modern Archangel Defense (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 b5 6.Bb3 Bc5
+152	Mongolian Attack	1.Nf3 Nf6 2.Nd4
+153	Monte Carlo Variation (French)	1.e4 e6 2.d4 d5 3.exd5 exd5 4.c4
+154	Montevideo Defense	1.d4 Nc6 2.d5 Nb8
+155	Moscow Variation (Semi-Slav)	1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 e6 5.Bg5 h6 (page writes 4.Nf3, a typo)
+156	Moscow Variation (Sicilian)	1.e4 c5 2.Nf3 d6 3.Bb5+
+157	Mujannah Formation (Old Benoni)	1.d4 c5 2.d5 f5
+158	Mujannah (Arabian) Opening (Bird's)	1.f4 d5 2.c4
+159	New Castle Gambit (French, Tarrasch)	1.e4 e6 2.d4 d5 3.Nd2 e5
+160	New York Variation (Benoni)	1.d4 Nf6 2.c4 c5 3.d5 e6 4.Nc3 exd5 5.cxd5 d6 6.e4 g6 7.Nf3 Bg7 8.h3
+161	Nordic Gambit (= Danish Gambit)	1.e4 e5 2.d4 exd4 3.c3
+162	Nordwalde Variation (King's Gambit Declined)	1.e4 e5 2.f4 Qf6
+163	Norfolk Gambit (Zukertort)	1.Nf3 d5 2.b3 c5 3.e4 (or 1.Nf3 d5 2.b3 Nf6 3.Bb2 c5 4.e4)
+164	North Sea Variation (Norwegian Defense, Modern)	1.e4 g6 2.d4 Nf6 3.e5 Nh5
+165	Norwegian Gambit (Modern Defense)	1.e4 g6 2.d4 Nf6 3.e5 Nh5 4.Be2 d6
+166	Norwegian Defense (Modern Defense)	1.e4 g6 2.d4 Nf6
+167	Norwegian Defense (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 b5 5.Bb3 Na5
+168	Nottingham Variation (Sicilian, Dragon)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 6.Be3 Bg7 7.Be2 Nc6 8.Nb3
+169	Novosibirsk Variation (Dunst Opening)	1.Nc3 c5 2.d4 cxd4 3.Qxd4 Nc6 4.Qh4
+170	Novosibirsk Variation (Sicilian)	1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5 6.Ndb5 d6 7.Bg5 a6 8.Na3 b5 9.Bxf6 gxf6 10.Nd5 Bg7
+171	Nuremberg Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 f6
+172	Odessa Variation (King's Indian)	1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 0-0 6.Be2 e5 7.0-0 Nc6 8.d5 Ne7 9.Bg5
+173	Omaha Gambit (Vienna Game)	1.e4 e5 2.Nc3 d6 3.f4
+174	Oxford Variation (Vienna Game)	1.e4 e5 2.Nc3 Nf6 3.f4 d5 4.fxe5 Nxe4 5.d3
+175	Oxford Gambit (Four Knights)	1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.d4 Bb4 5.d5 Nd4
+176	Paris Defense (Semi-Italian Opening)	1.e4 e5 2.Nf3 Nc6 3.Bc4 d6
+177	Paris Gambit	1.Nh3 d5 2.g3 e5 3.f4
+178	Paris (Amar) Opening	1.Nh3
+179	Persian Opening	1.c3 c5 2.Qa4 Nf6 3.g4
+180	Peruvian Variation (QGD)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 c5
+181	Philippine Attack (Pirc)	1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Bg5 Bg7 5.f4
+182	Pittsburgh Variation (QGD)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 Nbd7 6.Nf3 b6 7.cxd5 exd5 8.Bb5
+183	Podebrady Variation (Sicilian)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 Nc6 6.Bg5 e6 7.Nb3
+184	Polish Opening (Orangutan)	1.b4
+185	Polish Defense	1.d4 b5 (or 1.Nf3 Nf6 2.g3 b5)
+186	Polish Attack	1.Nf3 Nf6 2.b4
+187	Polish Gambit	1.e4 b5 2.Bxb5 c6
+188	Polish Gambit (Anderssen Opening)	1.a3 a5 2.b4
+189	Polish Spike	1.b4 Nf6 2.Bb2 g6 3.g4
+190	Polish Variation (Indian Game)	1.d4 Nf6 2.Nf3 b5
+191	Portsmouth Gambit (Sicilian)	1.e4 c5 2.Nf3 Nc6 3.b4
+192	Portuguese Gambit (Scandinavian)	1.e4 d5 2.exd5 Nf6 3.d4 Bg4 4.f3 Bf5 5.Bb5+ Nbd7
+193	Portuguese Opening	1.e4 e5 2.Bb5
+194	Portuguese Variation (King's Gambit)	1.e4 e5 2.f4 exf4 3.Nf3 g5 4.Bc4 g4 5.Ne5 Qh4+ 6.Kf1 Nc6
+195	Prague Variation (Tarrasch Defense)	1.d4 d5 2.c4 e6 3.Nc3 c5 4.cxd5 exd5 5.Nf3 Nc6 6.g3 Nf6
+196	Prussian Game (= Two Knights Defense)	1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6
+197	Pyrenees Gambit	1.d4 Nf6 2.c4 b5
+198	Riga Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 Nxe4 6.d4 exd4
+199	Rio de Janeiro Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.0-0 Nxe4 5.d4 Be7
+200	Romanian Opening (= Dunst Opening)	1.Nc3
+201	Romanian Defense (Wing Gambit)	1.e4 c5 2.b4 cxb4 3.a3 d5 4.exd5 Qxd5 5.Nf3 e5 6.Bb2 Nc6 7.c4 Qe6
+202	Rotterdam Variation (Slav)	1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.e3 Bf5 5.cxd5 cxd5 6.Qb3
+203	Russian Defense (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 d6
+204	Russian Game (Petrov's Defense)	1.e4 e5 2.Nf3 Nf6
+205	San Francisco Gambit (Sicilian)	1.e4 c5 2.Nf3 Nc6 3.Bb5 Na5 4.b4
+206	San Remo Variation (Nimzo-Indian)	1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.Qc2 d5 5.a3 Bxc3+ 6.Qxc3 Ne4 7.Qc2 Nc6 8.e3 e5
+207	San Sebastian Variation (QGD)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Nf3 c5 5.cxd5 Nxd5 6.e4 Nxc3 7.bxc3 cxd4 8.cxd4 Bb4+ 9.Bd2 Qa5
+208	Saragossa Opening	1.c3
+209	Scandinavian Defense	1.e4 d5
+210	Scheveningen Variation (Sicilian)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e6
+211	Scotch Four Knights Game	1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.d4
+212	Scotch Gambit	1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4
+213	Scotch Game	1.e4 e5 2.Nf3 Nc6 3.d4
+214	Seattle Gambit (Budapest Gambit)	1.d4 Nf6 2.c4 e5 3.dxe5 Ng4 4.e4 h5 (page writes 3.dx5)
+215	Semmering Variation (Semi-Slav)	1.d4 d5 2.c4 e6 3.Nf3 Nf6 4.e3 c6 5.Nbd2 Nbd7 6.Bd3 c5
+216	Seville Variation (Grünfeld)	1.d4 Nf6 2.c4 g6 3.Nc3 d5 4.cxd5 Nxd5 5.e4 Nxc3 6.bxc3 Bg7 7.Bc4 c5 8.Ne2 Nc6 9.Be3 0-0 10.0-0 Bg4 11.f3 Na5 12.Bxf7+
+217	Siberian Attack (Indian Defense)	1.d4 Nf6 2.Qd3 d5 3.Nc3
+218	Siberian Trap (Sicilian, Smith-Morra)	1.e4 c5 2.d4 cxd4 3.c3 dxc3 4.Nxc3 Nc6 5.Nf3 e6 6.Bc4 Qc7 7.0-0 Nf6 8.Qe2 Ng4 9.h3?? Nd4
+219	Sicilian Defense	1.e4 c5
+220	Sicilian (Wing) Gambit	1.e4 c5 2.b4
+221	Slav Defense	1.d4 d5 2.c4 c6
+222	Spanish Game (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5
+223	Stockholm Variation (Englund Gambit)	1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7 4.Qd5
+224	Stockholm Variation (Grünfeld)	1.d4 Nf6 2.c4 g6 3.Nc3 d5 4.Nf3 Bg7 5.Bg5
+225	St. Petersburg Variation (Nimzo-Indian)	1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.e3 b6
+226	St. Petersburg Variation (Ruy Lopez)	1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.0-0 Nxe4 6.d4 b5 7.Bb3 d5 8.dxe5 Be6 9.c3 Bc5 10.Nbd2
+227	Swedish Variation (QGD, Tarrasch)	1.d4 d5 2.c4 e6 3.Nc3 c5 4.cxd5 exd5 5.Nf3 Nc6 6.g3 c4
+228	Swiss Gambit (Bird's Opening)	1.f4 f5 2.e4
+229	Swiss Variation (French)	1.e4 e6 2.d4 d5 3.Nc3 Nf6 4.Bd3
+230	Tashkent Attack (King's Gambit)	1.e4 e5 2.f4 exf4 3.Nf3 Nf6 4.e5 Nh5 5.g4
+231	Transylvania Variation (Vienna Game)	1.e4 e5 2.Nc3 Nf6 3.Bc4 Nxe4 4.Qh5 Nd6 5.Bb3 Nc6 6.Nb5
+232	Trencianske-Teplice Gambit (Two Knights)	1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.d4
+233	Tuebingen Variation (Polish Opening)	1.b4 Nh6
+234	Tuebingen Gambit (Dunst Opening)	1.Nc3 Nf6 2.g4
+235	Turkish (Elephant) Gambit	1.e4 e5 2.Nf3 d5
+236	Ueberlinger Gambit (Indian Defense)	1.d4 Nf6 2.g3 e5
+237	Ukrainian Variation (Old Indian)	1.d4 Nf6 2.c4 d6 3.Nc3 e5
+238	Valencia (Mieses) Opening	1.d3 e5 2.Nd2
+239	Venezolana Variation (Mieses Opening)	1.d3 c5 2.Nc3 Nc6 3.g3
+240	Venice Attack (Sicilian)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5 6.Bb5+ (or with 5.f3)
+241	Venice Variation (QGD)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 c5 5.cxd5 Qb6
+242	Vienna Game	1.e4 e5 2.Nc3
+243	Vienna Gambit	1.e4 e5 2.Nc3 Nc6 3.f4
+244	Vienna Variation (QGD, Ragozin)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Nf3 Bb4 5.Bg5 dxc4 6.e4
+245	Vietnamese Gambit	1.e4 e5 2.Nf3 Nc6 3.Bc4 b5
+246	Vinohrady Variation (Sicilian)	1.e4 c5 2.Nc3 Nc6 3.g4
+247	Volga Gambit	1.d4 Nf6 2.c4 c5 3.d5 b5
+248	Voronezh Variation (Alekhine's Defense)	1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.c4 Nb6 5.exd6 cxd6 6.Nc3 g6 7.Be3 Bg7 8.Rc1 0-0 9.b3
+249	Warsaw Variation (Dutch)	1.d4 f5 2.c4 Nf6 3.g3 g6 4.Bg2 Bg7 5.Nf3 0-0 6.0-0 d6 7.Nc3 c6
+250	Westphalia Defense (QGD, = Manhattan)	1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.Nf3 Bb4 (or 5.e3 c5)
+251	Wiesbaden Variation (Slav)	1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5 6.Ne5 e6
+252	Wilkes-Barre Variation (Two Knights)	1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5!?
+253	Yerevan System (Sicilian)	1.e4 c5 2.Nf3 a6 3.Nc3
+254	Yugoslav Attack (Sicilian, Dragon)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 6.Be3 Bg7 7.f3
+255	Yugoslav Defense (= Pirc Defense)	1.e4 d6 2.d4 Nf6 3.Nc3 g6
+256	Yugoslav Variation (Benko Gambit)	1.d4 Nf6 2.c4 c5 3.d5 b5 4.cxb5 a6 5.bxa6 g6 6.Nc3 Bxa6 7.e4 Bxf1 8.Kxf1 d6 9.Nge2
+257	Yugoslav Variation (King's Indian)	1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.Nf3 d6 5.g3 0-0 6.Bg2 c5
+258	Zagreb Variation (Sicilian, Najdorf)	1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6.g3
+259	Zaire Defense (Queen's Knight Defense)	1.d4 Nc6 2.d5 Nb8 3.e4 Nf6 4.e5 Ng8
+260	Zurich Gambit	1.d4 d5 2.g4
+261	Zurich Variation (Nimzo-Indian)	1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.Qc2 Nc6
