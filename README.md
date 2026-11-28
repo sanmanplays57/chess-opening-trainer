@@ -1,6 +1,6 @@
 # Chess Opening Trainer
 
-A single-page opening trainer for a beginner: White repertoires for 1.e4 and 1.d4 (London System), Black repertoires against 1.e4, 1.d4 and other first moves, with practice, named openings, easy checkmates and basic strategies. No build step and no server: open `index.html` in a browser.
+A single-page opening trainer for a beginner: White repertoires for 1.e4 and 1.d4 (London System), Black repertoires against 1.e4, 1.d4 and other first moves, with practice, named openings, easy checkmates and basic strategies. No build step and no server: open `index.html` in a browser, or use it online at **https://sanmanplays57.github.io/chess-opening-trainer/**.
 
 ## What is in it
 
